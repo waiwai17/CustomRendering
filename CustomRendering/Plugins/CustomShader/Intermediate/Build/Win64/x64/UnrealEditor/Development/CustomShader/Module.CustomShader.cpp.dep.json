@@ -1,0 +1,35 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\ue5.3\\render\\plugins\\customshader\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\customshader\\module.customshader.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unrealenginecode\\unrealengine\\engine\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\engine\\sharedpch.engine.cpp20.h.pch",
+        "Includes": [
+            "d:\\ue5.3\\render\\plugins\\customshader\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\customshader\\definitions.customshader.h",
+            "d:\\ue5.3\\render\\plugins\\customshader\\intermediate\\build\\win64\\unrealeditor\\inc\\customshader\\uht\\customshader.init.gen.cpp",
+            "d:\\ue5.3\\render\\plugins\\customshader\\intermediate\\build\\win64\\unrealeditor\\inc\\customshader\\uht\\mymeshcomponent.gen.cpp",
+            "d:\\ue5.3\\render\\plugins\\customshader\\source\\customshader\\public\\mymeshcomponent.h",
+            "d:\\ue5.3\\render\\plugins\\customshader\\intermediate\\build\\win64\\unrealeditor\\inc\\customshader\\uht\\mymeshcomponent.generated.h",
+            "d:\\ue5.3\\render\\plugins\\customshader\\source\\customshader\\private\\customshader.cpp",
+            "d:\\ue5.3\\render\\plugins\\customshader\\source\\customshader\\public\\customshader.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\projects\\public\\interfaces\\ipluginmanager.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\projects\\public\\plugindescriptor.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\projects\\public\\custombuildsteps.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\projects\\public\\localizationdescriptor.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\projects\\public\\moduledescriptor.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\projects\\public\\pluginreferencedescriptor.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\projects\\public\\versescope.h",
+            "d:\\ue5.3\\render\\plugins\\customshader\\source\\customshader\\private\\mymeshcomponent.cpp",
+            "d:\\ue5.3\\render\\plugins\\customshader\\source\\customshader\\public\\mymeshvertexfactory.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\engine\\public\\materialdomain.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\materialdomain.generated.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\renderer\\public\\meshdrawshaderbindings.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\renderer\\public\\meshmaterialshader.h",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\renderer\\public\\materialshader.h",
+            "d:\\ue5.3\\render\\plugins\\customshader\\source\\customshader\\private\\mymeshvertexfactory.cpp",
+            "d:\\unrealenginecode\\unrealengine\\engine\\source\\runtime\\rhi\\public\\datadrivenshaderplatforminfo.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

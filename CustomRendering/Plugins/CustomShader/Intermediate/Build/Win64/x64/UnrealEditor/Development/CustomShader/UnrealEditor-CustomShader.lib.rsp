@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-CustomShader.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\Engine\SharedPCH.Engine.Cpp20.h.obj"
+"D:\UE5.3\Render\Plugins\CustomShader\Intermediate\Build\Win64\x64\UnrealEditor\Development\CustomShader\Module.CustomShader.cpp.obj"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\Default.rc2.res"
+/OUT:"D:\UE5.3\Render\Plugins\CustomShader\Intermediate\Build\Win64\x64\UnrealEditor\Development\CustomShader\UnrealEditor-CustomShader.lib"

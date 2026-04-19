@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.CustomShader.cpp.obj": [
+			"CustomShader.init.gen.cpp.obj",
+			"MyMeshComponent.gen.cpp.obj",
+			"CustomShader.cpp.obj",
+			"MyMeshComponent.cpp.obj",
+			"MyMeshVertexFactory.cpp.obj"
+		]
+	}
+}

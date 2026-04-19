@@ -1,0 +1,8 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.CustomShader.cpp.obj": [
+			"CustomShader.cpp.obj"
+		]
+	}
+}
